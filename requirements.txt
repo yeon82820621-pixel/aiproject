@@ -7,3 +7,5 @@ plotly>=5.20.0
 numpy
 scikit-learn
 matplotlib
+geopy
+requests
